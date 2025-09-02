@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--<h1 align="center">Hi 👋, I'm faeezzy</h1>
+<h1 align="center">Hi 👋, I'm faeezzy</h1>
 <h3 align="center">Aspiring data scientist</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=faeezzy&label=Profile%20views&color=0e75b6&style=flat" alt="faeezzy" /> </p>
@@ -27,7 +25,3 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=faeezzy&show_icons=true&locale=en" alt="faeezzy" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=faeezzy&" alt="faeezzy" /></p>
-
-**faeezzy/faeezzy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
