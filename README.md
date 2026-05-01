@@ -1,27 +1,46 @@
-<h1 align="center">Hi 👋, I'm faeezzy</h1>
-<h3 align="center">Aspiring data scientist</h3>
+# Hi 👋, I'm Faizah Zahra (faeezzy)
+### Data Science · Machine Learning · IoT · Aerospace
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=faeezzy&label=Profile%20views&color=0e75b6&style=flat" alt="faeezzy" /> </p>
+> Data Science student at Telkom University, Indonesia.  
+> Turning raw data into insights — from ML models to embedded sensor systems.  
+> Passionate about the intersection of **data, aviation, and intelligent systems**.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=faeezzy" alt="faeezzy" /></a> </p>
+---
 
-- 💬 Ask me about **python**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
 
-- 📫 How to reach me **faizahzahraaqilah@gmail.com**
+---
 
-- ⚡ Fun fact **a passionate learner**
+### 🧠 About me
+- 🔬 Exploring ML pipelines for structured & sensor data
+- ⚙️ Building IoT systems with Arduino + KiCad PCB design
+- ✈️ Interested in data applications for aerospace & UAV systems
+- 💬 Ask me about **Python** or **data workflows**
+- 🏆 Competed in hackathons; always building something
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/faizah zahra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faizah zahra" height="30" width="40" /></a>
-<a href="https://instagram.com/faizahzhraa_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="faizahzhraa_" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### 🎯 Focus Areas
+`Machine Learning` `Data Engineering` `IoT Systems` `Aerospace Data` `Data Visualization` `Embedded Systems`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=faeezzy&show_icons=true&locale=en&layout=compact" alt="faeezzy" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=faeezzy&show_icons=true&locale=en" alt="faeezzy" /></p>
+### 🛠 Tech Stack
+```
+Language    : Python (Pandas, NumPy), Go, SQL
+Viz         : Tableau, Power BI
+Hardware    : Arduino, KiCad (PCB Design)
+Tools       : Git, GitHub
+```
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=faeezzy&" alt="faeezzy" /></p>
+---
+
+### 📫 Connect with me
+- 📧 faizahzahraaqilah@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/faizah-zahra-aqilah-671782325 )
+- 📸 [Instagram](https://www.instagram.com/faizahzhraa_)
