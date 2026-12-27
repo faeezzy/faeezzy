@@ -16,4 +16,4 @@ Python · C++ · SQL · Pine Script
 
 > A good-looking backtest is easy. An honest one is the goal.
 
-📫 [LinkedIn]((https://www.linkedin.com/in/faizah-zahra-aqilah-671782325/))l
+📫 [LinkedIn](https://www.linkedin.com/in/faizah-zahra-aqilah-671782325/)
